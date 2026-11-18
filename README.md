@@ -30,3 +30,20 @@ Download: [SpaceInvaders.v32](SpaceInvaders/SpaceInvaders.v32)
 ![gameplay screenshot 2](SpaceInvaders/images/gameplay2.png)
 ![gameplay screenshot 3](SpaceInvaders/images/gameplay3.png)
 ![pause menu](SpaceInvaders/images/pause.png)
+
+## V32Racer
+
+a 2.5D banking  hover-racer for the Vircon32 fantasy  console, written in
+Lua  and  built with  [v32lua](https://github.com/wedge1020/v32lua),  and
+optimized with the [v32opt](https://github.com/wedge1020/v32opt) assembly
+optimizer.  Think Pole  Position  /  Rad Racer  /  F-Zero,  but the  road
+*rolls*: corners  are banked, a  few straights corkscrew, and  your craft
+banks with  it. Three laps, seven  AI rivals, eight courses,  boost pads,
+course select, countdown, results with best times on the memory card, and
+a pause menu.
+
+Download: [V32Racer.v32](V32Racer/V32Racer.v32)
+
+![title screen](V32Racer/images/V32Racer-title.png)
+![gameplay screenshot 1](V32Racer/images/V32Racer-racing1.png)
+![gameplay screenshot 2](V32Racer/images/V32Racer-racing2.png)
