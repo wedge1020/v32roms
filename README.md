@@ -47,3 +47,23 @@ Download: [V32Racer.v32](V32Racer/V32Racer.v32)
 ![title screen](V32Racer/images/V32Racer-title.png)
 ![gameplay screenshot 1](V32Racer/images/V32Racer-racing1.png)
 ![gameplay screenshot 2](V32Racer/images/V32Racer-racing2.png)
+
+## rogue
+
+A  port if  the classic  text-based  dungeon-crawling game  in which  you
+explore  randomly  generated  levels,  fight  monsters,  and  search  for
+treasure.  Its dungeon  and  characters appear  as  symbols.
+
+Controls are performed via various  gamepad button and menu combinations.
+
+Also includes keyboard support via v32io.
+
+Written    in    standard    C,    meant   to    be    transpiled    with
+[v32c++](https://github.com/wedge1020/v32cxx),  and  optimized  with  the
+[v32opt](https://github.com/wedge1020/v32opt) assembly optimizer.
+
+Download: [rogue.v32](rogue/rogue.v32)
+
+![title screen](rogue/images/rogue-title.png)
+![gameplay screenshot 1](rogue/images/rogue-gameplay1.png)
+![gameplay screenshot 2](rogue/images/rogue-gameplay1.png)
