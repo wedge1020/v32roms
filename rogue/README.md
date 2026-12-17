@@ -122,7 +122,7 @@ In menus: up/down, A picks, B cancels.
 
 ### Keyboard (v32io v32kbd)
 
-A v32io keyboard on gamepad port 2 plays Rogue as on a terminal, and the
+A v32io keyboard on gamepad port 3 plays Rogue as on a terminal, and the
 gamepad on port 1 keeps working beside it (the two can be mixed freely).
 The keyboard can be a real USB keyboard through the v32io adaptor, the
 `v32kbd` device of a patched DesktopEmulator, or v32sim's emulated one

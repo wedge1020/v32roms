@@ -56,7 +56,7 @@ treasure.  Its dungeon  and  characters appear  as  symbols.
 
 Controls are performed via various  gamepad button and menu combinations.
 
-Also includes keyboard support via v32io.
+Also includes keyboard support via v32io (on gamepad port 3).
 
 Written    in    standard    C,    meant   to    be    transpiled    with
 [v32c++](https://github.com/wedge1020/v32cxx),  and  optimized  with  the
