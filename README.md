@@ -79,6 +79,8 @@ Written  in Lua  with [v32lua](https://github.com/wedge1020/v32lua),  and
 optimized with the [v32opt](https://github.com/wedge1020/v32opt) assembly
 optimizer.
 
+Download: [ARCAVITA.v32](ARCAVITA/ARCAVITA.v32)
+
 ![title screen](ARCAVITA/images/title.png)
 ![menu](ARCAVITA/images/menu.png)
 ![gameplay screenshot 1](ARCAVITA/images/wilds.png)
