@@ -67,3 +67,19 @@ Download: [rogue.v32](rogue/rogue.v32)
 ![title screen](rogue/images/rogue-title.png)
 ![gameplay screenshot 1](rogue/images/rogue-gameplay1.png)
 ![gameplay screenshot 2](rogue/images/rogue-gameplay2.png)
+
+## ARCAVITA
+
+A colony  builder with tower defense  and survival modes. Build  a colony
+under  a dome  in  one of  five  hostile places,  keep  it breathing  and
+powered,  and defend  the  dome. The  colony  is drawn  **isometrically**
+(SimCity 2000 style), or can be viewed top-down.
+
+Written  in Lua  with [v32lua](https://github.com/wedge1020/v32lua),  and
+optimized with the [v32opt](https://github.com/wedge1020/v32opt) assembly
+optimizer.
+
+![title screen](ARCAVITA/images/title.png)
+![menu](ARCAVITA/images/menu.png)
+![gameplay screenshot 1](ARCAVITA/images/wilds.png)
+![gameplay screenshot 2](ARCAVITA/images/defend.png)
