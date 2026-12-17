@@ -66,4 +66,4 @@ Download: [rogue.v32](rogue/rogue.v32)
 
 ![title screen](rogue/images/rogue-title.png)
 ![gameplay screenshot 1](rogue/images/rogue-gameplay1.png)
-![gameplay screenshot 2](rogue/images/rogue-gameplay1.png)
+![gameplay screenshot 2](rogue/images/rogue-gameplay2.png)
