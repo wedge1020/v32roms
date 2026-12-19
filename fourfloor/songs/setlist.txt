@@ -1,0 +1,13 @@
+# songs in menu order:  NAME  EMBLEM (0..11, the EMBLEM sprites)  PALETTE (0..5, src/gfx.lua)  DANCER (0 the dancer, 1 the alien)
+tileshine     0  0
+rubbersole    3  3
+marigold      1  1  1
+cancan        6  0
+turkish      10  5
+elise         8  2
+korobeiniki  11  4  1
+lasttrain     5  3
+concretemoon  2  2  1
+mountainking  7  4
+toccata       9  1
+overclock     4  5  1

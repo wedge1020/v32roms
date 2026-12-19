@@ -1,0 +1,169 @@
+# title: Rubber Sole
+# artist: V32SYNTH
+# key: d dorian
+# genre: funk
+
+tempo 108
+
+instrument lead  wave=pulse25 vol=0.45 adsr=1,6,0.6,5 vibrato=0.08,6,10
+instrument bell  wave=triangle vol=0.45 adsr=2,10,0.6,12 vibrato=0.15,5,8
+instrument organ wave=square vol=0.2 adsr=2,8,0.7,8 detune=0.06
+instrument spark wave=pulse12 vol=0.13 adsr=1,6,0.5,6 detune=0.1
+instrument clavm wave=pulse12 vol=0.17 adsr=0,5,0,1 arp=0,3,7,10 arpspeed=1
+instrument clav7 wave=pulse12 vol=0.17 adsr=0,5,0,1 arp=0,4,7,10 arpspeed=1
+instrument clavM wave=pulse12 vol=0.17 adsr=0,5,0,1 arp=0,4,7,12 arpspeed=1
+instrument bass  wave=nestri vol=0.55 adsr=0,6,0.5,2
+instrument kick  wave=sine vol=0.7 adsr=0,6,0,0 slide=-1.6 pitch=c3
+instrument clap  wave=noise vol=0.38 adsr=0,6,0,0 pitch=c6
+instrument hat   wave=noise vol=0.12 adsr=0,2,0,0 pitch=c8
+instrument riser wave=saw vol=0.1 adsr=20,0,1,10 slide=0.06
+instrument crash wave=noise vol=0.22 adsr=0,40,0,0 pitch=c7
+
+# ---- full song ----
+song main
+# intro
+1: @lead o5 l8 q7 [ r1 ]2 d8 f8 a8. g16 f8 d8 r8 e16 d16 r8 d8 f16 g16 a8 >c8 c8 <a8 r8
+2: @organ o4 l8 q8 [ r1 ]4
+3: @clavM o4 l8 q7 [ r1 ]2 [ @clavm r8 d16 d16 r8 d16 r16 r8 d16 d16 r8 d16 r16 ]2
+4: @bass o2 l8 q7 [ d8. d16 r8 > d16 < d16 d8 r16 > c16 < d8 > d16 r16 < ]2
+4: [ g8. g16 r8 > g16 < g16 g8 r16 > f16 < g8 > g16 r16 < ]2
+5: @kick o3 l4 [ c8 r8 r8 c8 c8 r8 c8 r8 ]4
+6: @clap o6 l4 [ r1 ]2 [ r4 c4 r4 c4 ]2
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]4
+8: @crash o7 l1 c1 [ r1 ]3
+
+# verse
+1: @lead o5 l8 q7 d8 f8 a8. g16 f8 d8 r8 e16 d16 r8 d8 f16 g16 a8 >c8 c8 <a8 r8 g8 b8 >d8. c16 <b8 g8 r8 f16 g16
+1: r8 g8 b16 >d16 f8 d8 c8. <b16 g8 d8 f8 a8. g16 f8 d8 r8 e16 d16 r8 d8 f16 g16 a8 >c8 c8 <a8 r8
+1: g8 b8 >d8. c16 <b8 g8 r8 f16 g16 r8 a8 >c16 e16 g8 e8 c8. <a16 g8
+2: @organ o4 l8 q8 [ a1 ]2 b1 d1 [ a1 ]2 b1 >c1<
+3: @clavM o4 l8 q7 [ @clavm r8 d16 d16 r8 d16 r16 r8 d16 d16 r8 d16 r16 ]2
+3: [ @clav7 r8 < g16 g16 r8 g16 r16 r8 g16 g16 r8 g16 r16 > ]2 [ @clavm r8 d16 d16 r8 d16 r16 r8 d16 d16 r8 d16 r16 ]2
+3: @clav7 r8 < g16 g16 r8 g16 r16 r8 g16 g16 r8 g16 r16 > @clavm r8 < a16 a16 r8 a16 r16 r8 a16 a16 r8 a16 r16 >
+4: @bass o2 l8 q7 [ d8. d16 r8 > d16 < d16 d8 r16 > c16 < d8 > d16 r16 < ]2
+4: [ g8. g16 r8 > g16 < g16 g8 r16 > f16 < g8 > g16 r16 < ]2 [ d8. d16 r8 > d16 < d16 d8 r16 > c16 < d8 > d16 r16 < ]2
+4: g8. g16 r8 > g16 < g16 g8 r16 > f16 < g8 > g16 r16 < a8. a16 r8 > a16 < a16 a8 r16 > g16 < a8 > a16 r16 <
+5: @kick o3 l4 [ c8 r8 r8 c8 c8 r8 c8 r8 ]8
+6: @clap o6 l4 [ r4 c4 r4 c4 ]8
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]8
+8: @crash o7 l1 [ r1 ]8
+
+# build
+1: @lead o5 l8 q7 d8 d8 f8 f8 a8 a8 >c8 c8< b8 b8 >d8 d8 f8 f8 g8 r8<
+2: @organ o4 l8 q8 [ r1 ]2
+3: @clavM o4 l8 q7 @clavm r8 d16 d16 r8 d8 r8 d16 d16 r8 d8 @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 >
+4: @bass o2 l8 q7 d8. d16 r8 > d16 < d16 d8 r16 > c16 < d8 > d16 r16 <
+4: g8. g16 r8 > g16 < g16 g8 r16 > f16 < g8 > g16 r16 <
+5: @kick o3 l4 c8 r8 r8 c8 c8 r8 c8 r8 c8 r8 r8 c8 c8 r8 c16 c16 c16 c16
+6: @clap o6 l4 r4 c4 r4 c4 r4 c4 r4 c8 c8
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]2
+8: @riser o4 l1 o4 d1 o5 g1
+
+# chorus
+1: @lead o5 l8 q7 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 d8 <b8 r8 a8. a16 g8 f8 d8 f16 g16 a8 r8
+1: r8 a8 >c8 d8 f8. e16 d8 <r8 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 f8 g8 f8< a8 >c8 e8. e16 d8 c8 <a8 r8
+1: g8 b8 >d4 c8 <b8 g4
+2: @organ o4 l8 q8 [ r1 ]4 >c1< >d1< >e1< >d1<
+3: @clavM o4 l8 q7 @clavM r8 f16 f16 r8 f8 r8 f16 f16 r8 f8 @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 >
+3: [ @clavm r8 d16 d16 r8 d8 r8 d16 d16 r8 d8 ]2 @clavM r8 f16 f16 r8 f8 r8 f16 f16 r8 f8
+3: @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 > @clavm r8 < a16 a16 r8 a8 r8 a16 a16 r8 a8 >
+3: @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 >
+4: @bass o2 l8 q7 f8. f16 r16 f16 > f16 d16 c8 < f8 r16 > c16 d16 f16 <
+4: g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 < [ d8. d16 r16 d16 > d16 c16 < a8 d8 r16 a16 > c16 d16 < ]2
+4: f8. f16 r16 f16 > f16 d16 c8 < f8 r16 > c16 d16 f16 < g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 <
+4: a8. a16 r16 a16 > a16 g16 e8 < a8 r16 > e16 g16 a16 < g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 <
+5: @kick o3 l4 [ c8 r8 r8 c8 c8 r8 c8 c16 r16 ]8
+6: @clap o6 l4 [ r4 c4 r4 c4 ]8
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]8
+8: @crash o7 l1 c1 [ r1 ]7
+
+# breakdown
+1: @bell o5 l8 q8 e1 d1 f2 a2 g2 b2
+2: @organ o4 l8 q8 c1 b1 c1 d1
+3: @clavM o4 l8 q7 @clavm r8 < a16 a16 r8 a16 r16 r8 a16 a16 r8 a16 r16 >
+3: @clav7 r8 < g16 g16 r8 g16 r16 r8 g16 g16 r8 g16 r16 > @clavM r8 f16 f16 r8 f16 r16 r8 f16 f16 r8 f16 r16
+3: @clav7 r8 < g16 g16 r8 g16 r16 r8 g16 g16 r8 g16 r16 >
+4: @bass o2 l8 q7 a1 g1 f1 g1
+5: @kick o3 l4 [ r1 ]3 c8 r8 r8 c8 c8 r8 c8 r8
+6: @clap o6 l4 [ r1 ]3 r4 c4 r4 c4
+7: @hat o8 l8 [ v8 c8 c8 c8 c8 c8 c8 c8 c8 v15 ]3
+7: v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15
+8: @crash o7 l1 [ r1 ]4
+
+# build 2
+1: @lead o5 l8 q7 d8 d8 f8 f8 a8 a8 >c8 c8< b8 b8 >d8 d8 f8 f8 g8 r8<
+2: @organ o4 l8 q8 [ r1 ]2
+3: @clavM o4 l8 q7 @clavm r8 d16 d16 r8 d8 r8 d16 d16 r8 d8 @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 >
+4: @bass o2 l8 q7 d8. d16 r8 > d16 < d16 d8 r16 > c16 < d8 > d16 r16 <
+4: g8. g16 r8 > g16 < g16 g8 r16 > f16 < g8 > g16 r16 <
+5: @kick o3 l4 c8 r8 r8 c8 c8 r8 c8 r8 c8 r8 r8 c8 c8 r8 c16 c16 c16 c16
+6: @clap o6 l4 r4 c4 r4 c4 r4 c4 r4 c8 c8
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]2
+8: @riser o4 l1 o4 d1 o5 g1
+
+# final chorus
+1: @lead o5 l8 q7 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 d8 <b8 r8 a8. a16 g8 f8 d8 f16 g16 a8 r8
+1: r8 a8 >c8 d8 f8. e16 d8 <r8 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 f8 g8 f8< a8 >c8 e8. e16 d8 c8 <a8 r8
+1: g8 b8 >d8 c8 <b8 g8 >d4<
+2: @organ o4 l8 q8 a1 b1 [ a1 ]2 >c1< >d1< >e1< >d1<
+3: @clavM o4 l8 q7 @clavM r8 f16 f16 r8 f8 r8 f16 f16 r8 f8 @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 >
+3: [ @clavm r8 d16 d16 r8 d8 r8 d16 d16 r8 d8 ]2 @clavM r8 f16 f16 r8 f8 r8 f16 f16 r8 f8
+3: @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 > @clavm r8 < a16 a16 r8 a8 r8 a16 a16 r8 a8 >
+3: @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 >
+4: @bass o2 l8 q7 f8. f16 r16 f16 > f16 d16 c8 < f8 r16 > c16 d16 f16 <
+4: g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 < [ d8. d16 r16 d16 > d16 c16 < a8 d8 r16 a16 > c16 d16 < ]2
+4: f8. f16 r16 f16 > f16 d16 c8 < f8 r16 > c16 d16 f16 < g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 <
+4: a8. a16 r16 a16 > a16 g16 e8 < a8 r16 > e16 g16 a16 < g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 <
+5: @kick o3 l4 [ c8 r8 r8 c8 c8 r8 c8 c16 r16 ]8
+6: @clap o6 l4 [ r4 c4 r4 c4 ]7 r4 c4 r4 c8 c8
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]8
+8: @spark o5 l8 q7 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 d8 <b8 r8 a8. a16 g8 f8 d8 f16 g16 a8 r8
+8: r8 a8 >c8 d8 f8. e16 d8 <r8 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 f8 g8 f8< a8 >c8 e8. e16 d8 c8 <a8 r8
+8: g8 b8 >d8 c8 <b8 g8 >d4<
+
+# outro
+1: @lead o5 l8 q7 d8 f8 a8. g16 f8 d8 r8 e16 d16 r8 d8 f16 g16 a8 >c8 c8 <a8 r8 g8 b8 >d8. c16 <b8 g8 r8 g8 d4 r2.
+2: @organ o4 l8 q8 [ a1 ]2 b1 r1
+3: @clavM o4 l8 q7 [ @clavm r8 d16 d16 r8 d16 r16 r8 d16 d16 r8 d16 r16 ]2
+3: @clav7 r8 < g16 g16 r8 g16 r16 r8 g16 g16 r8 g16 r16 > @clavm d4 r2.
+4: @bass o2 l8 q7 [ d8. d16 r8 > d16 < d16 d8 r16 > c16 < d8 > d16 r16 < ]2
+4: g8. g16 r8 > g16 < g16 g8 r16 > f16 < g8 > g16 r16 < d4 r2.
+5: @kick o3 l4 [ c8 r8 r8 c8 c8 r8 c8 r8 ]2 c8 r8 r8 c8 c8 r8 c16 c16 c16 c16 c4 r2.
+6: @clap o6 l4 [ r4 c4 r4 c4 ]2 r4 c4 r4 c8 c8 r1
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]3
+7: r1
+8: @crash o7 l1 [ r1 ]3 c1
+
+end
+
+# ---- preview: the hook ----
+song preview loop
+# hook
+1: @lead o5 l8 q7 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 d8 <b8 r8 a8. a16 g8 f8 d8 f16 g16 a8 r8
+1: r8 a8 >c8 d8 f8. e16 d8 <r8 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 f8 g8 f8< a8 >c8 e8. e16 d8 c8 <a8 r8
+1: g8 b8 >d4 c8 <b8 g4
+2: @organ o4 l8 q8 a1 b1 [ a1 ]2 >c1< >d1< >e1< >d1<
+3: @clavM o4 l8 q7 @clavM r8 f16 f16 r8 f8 r8 f16 f16 r8 f8 @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 >
+3: [ @clavm r8 d16 d16 r8 d8 r8 d16 d16 r8 d8 ]2 @clavM r8 f16 f16 r8 f8 r8 f16 f16 r8 f8
+3: @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 > @clavm r8 < a16 a16 r8 a8 r8 a16 a16 r8 a8 >
+3: @clav7 r8 < g16 g16 r8 g8 r8 g16 g16 r8 g8 >
+4: @bass o2 l8 q7 f8. f16 r16 f16 > f16 d16 c8 < f8 r16 > c16 d16 f16 <
+4: g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 < [ d8. d16 r16 d16 > d16 c16 < a8 d8 r16 a16 > c16 d16 < ]2
+4: f8. f16 r16 f16 > f16 d16 c8 < f8 r16 > c16 d16 f16 < g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 <
+4: a8. a16 r16 a16 > a16 g16 e8 < a8 r16 > e16 g16 a16 < g8. g16 r16 g16 > g16 f16 d8 < g8 r16 > d16 f16 g16 <
+5: @kick o3 l4 [ c8 r8 r8 c8 c8 r8 c8 c16 r16 ]8
+6: @clap o6 l4 [ r4 c4 r4 c4 ]7 r4 c4 r4 c8 c8
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]8
+8: @spark o5 l8 q7 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 d8 <b8 r8 a8. a16 g8 f8 d8 f16 g16 a8 r8
+8: r8 a8 >c8 d8 f8. e16 d8 <r8 f8 a8 >c8. c16 d8 c8 <a8 r8 g8 b8 >d8. d16 e8 f8 g8 f8< a8 >c8 e8. e16 d8 c8 <a8 r8
+8: g8 b8 >d4 c8 <b8 g4
+
+end

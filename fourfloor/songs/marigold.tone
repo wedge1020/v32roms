@@ -1,0 +1,147 @@
+# title: Marigold
+# artist: V32SYNTH
+# key: g major
+# genre: chip pop
+
+tempo 132
+
+instrument lead  wave=pulse25 vol=0.45 adsr=1,6,0.6,6 vibrato=0.12,6,10
+instrument bell  wave=triangle vol=0.45 adsr=1,10,0.55,12 vibrato=0.15,5,8
+instrument harm  wave=pulse12 vol=0.2 adsr=1,8,0.5,8 detune=0.07
+instrument arpM  wave=square vol=0.14 adsr=0,10,0.4,4 arp=0,4,7 arpspeed=2
+instrument arpm  wave=square vol=0.14 adsr=0,10,0.4,4 arp=0,3,7 arpspeed=2
+instrument bass  wave=nestri vol=0.55 adsr=0,4,0.8,3
+instrument kick  wave=sine vol=0.7 adsr=0,6,0,0 slide=-1.6 pitch=c3
+instrument snare wave=noise vol=0.35 adsr=0,7,0,0 pitch=c6
+instrument hat   wave=noise vol=0.12 adsr=0,2,0,0 pitch=c8
+instrument spark wave=pulse12 vol=0.14 adsr=1,6,0.5,6 detune=0.12
+instrument riser wave=saw vol=0.1 adsr=20,0,1,10 slide=0.04
+instrument crash wave=noise vol=0.22 adsr=0,40,0,0 pitch=c7
+
+# ---- full song ----
+song main
+# intro
+1: @lead o5 l8 q7 [ r1 ]2 e4 g g >c4 c< b a4 a b a4 f+4
+2: @harm o4 l8 q7 [ r1 ]4
+3: @arpM o4 l8 @arpM < g4 g4 g4 g4 > @arpm e4 e4 e4 e4 @arpM c4 c4 c4 c4 @arpM d4 d4 d4 d4
+4: @bass o2 l8 q7 g8 g8 > g8 < g8 g8 > g8 < g8 > g8 < e8 e8 > e8 < e8 e8 > e8 < e8 > e8 <
+4: c8 c8 > c8 < c8 c8 > c8 < c8 > c8 < d8 d8 > d8 < d8 d8 > d8 < d8 > d8 <
+5: @kick o3 l4 [ c4 c4 c4 c4 ]4
+6: @snare o6 l4 [ r1 ]2 [ r4 c4 r4 c4 ]2
+7: @hat o8 l8 [ v15 c8 v7 c8 v11 c8 v7 c8 v15 c8 v7 c8 v11 c8 v7 c8 v15 ]4
+8: @crash o7 l1 c1 [ r1 ]3
+
+# verse
+1: @lead o5 l8 q7 b4 b a g4 g d e4 e g b4 a g g4 g e c4 e g a4 f+ a >d4 e d< b4 b a g4 g d e4 e g b4 a g g4 e c e4 g4
+1: a4 a b >d2<
+2: @harm o4 l8 q7 [ d1 | b1 | g1 | a1 ]2
+3: @arpM o4 l8 [ @arpM < g4 g4 g4 g4 > | @arpm e4 e4 e4 e4 | @arpM c4 c4 c4 c4 | @arpM d4 d4 d4 d4 ]2
+4: @bass o2 l8 q7
+4: [ g8 g8 > g8 < g8 g8 > g8 < g8 > g8 < | e8 e8 > e8 < e8 e8 > e8 < e8 > e8 < | c8 c8 > c8 < c8 c8 > c8 < c8 > c8 < | d8 d8 > d8 < d8 d8 > d8 < d8 > d8 < ]2
+5: @kick o3 l4 [ c4 r8 c8 c4 r4 ]8
+6: @snare o6 l4 [ r4 c4 r4 c4 ]8
+7: @hat o8 l8 [ v15 c8 v7 c8 v11 c8 v7 c8 v15 c8 v7 c8 v11 c8 v7 c8 v15 ]8
+8: @crash o7 l1 [ r1 ]8
+
+# prechorus
+1: @lead o5 l8 q7 g g g g b b b b g g g g >c c c c< a a a a >d d d d< >d d d d e4 f+4<
+2: @harm o4 l8 q7 b1 c1 [ a1 ]2
+3: @arpM o4 l8 @arpm e8 e8 e8 e8 e8 e8 e8 e8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 [ @arpM d8 d8 d8 d8 d8 d8 d8 d8 ]2
+4: @bass o2 l8 q7 e8 > e8 < e8 > e8 < e8 > e8 < e8 > e8 < c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 <
+4: [ d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 < ]2
+5: @kick o3 l4 [ c4 c4 c4 c4 ]4
+6: @snare o6 l4 [ r4 c4 r4 c4 ]2 r4 c4 r4 c8 c8 c8 c8 c8 c8 c16 c16 c16 c16 c16 c16 c16 c16
+7: @hat o8 l8 [ v15 c8 v7 c8 v11 c8 v7 c8 v15 c8 v7 c8 v11 c8 v7 c8 v15 ]2 v8 c8 c8 c8 c8 c8 c8 c8 c8 v15
+7: v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15
+8: @riser o4 l1 o3 e1 o4 c1 o4 a1 o5 d1
+
+# chorus
+1: @lead o5 l8 q7 e4 g g >c4 c< b a4 a b a4 f+4 d4 f+ f+ b4 a g e4 g b >e2< e4 g g >c4 c< b a4 a b a4 f+4
+1: b4 >d d d4 c< b a4 f+ a >d4 e4<
+2: @harm o4 l8 q7 [ r1 ]4 g1 a1 d1 f+1
+3: @arpM o4 l8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 @arpM d8 d8 d8 d8 d8 d8 d8 d8 @arpm < b8 b8 b8 b8 b8 b8 b8 b8 >
+3: @arpm e8 e8 e8 e8 e8 e8 e8 e8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 @arpM d8 d8 d8 d8 d8 d8 d8 d8
+3: @arpM < g8 g8 g8 g8 g8 g8 g8 g8 > @arpM d8 d8 d8 d8 d8 d8 d8 d8
+4: @bass o2 l8 q7 c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+4: b8 > b8 < b8 > b8 < b8 > b8 < b8 > b8 < e8 > e8 < e8 > e8 < e8 > e8 < e8 > e8 <
+4: c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+4: g8 > g8 < g8 > g8 < g8 > g8 < g8 > g8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+5: @kick o3 l4 [ c4 c4 c4 c4 ]8
+6: @snare o6 l4 [ r4 c4 r4 c4 ]8
+7: @hat o8 l8 [ v15 c8 v7 c8 v11 c8 v7 c8 v15 c8 v7 c8 v11 c8 v7 c8 v15 ]8
+8: @crash o7 l1 c1 [ r1 ]7
+
+# bridge
+1: @bell o5 l8 q8 e1 f+1 g1 a2 >d2<
+2: @harm o4 l8 q8 c1 d1 e1 f+1
+3: @arpM o4 l8 @arpm < a1 > @arpm < b1 > @arpM c1 @arpM d1
+4: @bass o2 l8 q7 a1 b1 c2 g2 d2 a2
+5: @kick o3 l4 [ r1 ]3 c4 c4 c4 c4
+6: @snare o6 l4 [ r1 ]3 r4 c4 r4 c4
+7: @hat o8 l8 [ v8 c8 c8 c8 c8 c8 c8 c8 c8 v15 ]3 v15 c8 v7 c8 v11 c8 v7 c8 v15 c8 v7 c8 v11 c8 v7 c8 v15
+8: @crash o7 l1 [ r1 ]4
+
+# prechorus 2
+1: @lead o5 l8 q7 g g g g b b b b g g g g >c c c c< a a a a >d d d d< >d d d d e4 f+4<
+2: @harm o4 l8 q7 b1 c1 [ a1 ]2
+3: @arpM o4 l8 @arpm e8 e8 e8 e8 e8 e8 e8 e8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 [ @arpM d8 d8 d8 d8 d8 d8 d8 d8 ]2
+4: @bass o2 l8 q7 e8 > e8 < e8 > e8 < e8 > e8 < e8 > e8 < c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 <
+4: [ d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 < ]2
+5: @kick o3 l4 [ c4 c4 c4 c4 ]4
+6: @snare o6 l4 [ r4 c4 r4 c4 ]2 r4 c4 r4 c8 c8 c8 c8 c8 c8 c16 c16 c16 c16 c16 c16 c16 c16
+7: @hat o8 l8 v15 c8 v7 c8 v11 c8 v7 c8 v15 c8 v7 c8 v11 c8 v7 c8 v15 [ v8 c8 c8 c8 c8 c8 c8 c8 c8 v15 ]2
+7: v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15
+8: @riser o4 l1 o3 e1 o4 c1 o4 a1 o5 d1
+
+# final chorus
+1: @lead o5 l8 q7 e4 g g >c4 c< b a4 a b a4 f+4 d4 f+ f+ b4 a g e4 g b >e2< e4 g g >c4 c< b a4 a b a4 f+4
+1: b4 >d d d4 c< b a4 f+ a >d4 f+4<
+2: @harm o5 l8 q7 c4 e e a4 a g f+4 f+ g f+4 d4 <b4 >d d g4 f+ e <b4 >e g b2 c4 e e a4 a g f+4 f+ g f+4 d4
+2: g4 b b b4 a g f+4 d f+ a4 b4
+3: @arpM o4 l8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 @arpM d8 d8 d8 d8 d8 d8 d8 d8 @arpm < b8 b8 b8 b8 b8 b8 b8 b8 >
+3: @arpm e8 e8 e8 e8 e8 e8 e8 e8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 @arpM d8 d8 d8 d8 d8 d8 d8 d8
+3: @arpM < g8 g8 g8 g8 g8 g8 g8 g8 > @arpM d8 d8 d8 d8 d8 d8 d8 d8
+4: @bass o2 l8 q7 c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+4: b8 > b8 < b8 > b8 < b8 > b8 < b8 > b8 < e8 > e8 < e8 > e8 < e8 > e8 < e8 > e8 <
+4: c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+4: g8 > g8 < g8 > g8 < g8 > g8 < g8 > g8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+5: @kick o3 l4 [ c4 c4 c4 c4 ]8
+6: @snare o6 l4 [ r4 c4 r4 c4 ]7 r4 c4 r4 c8 c8
+7: @hat o8 l8
+7: [ v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v12 c16 v5 c16 v9 c16 v5 c16 v15 ]8
+8: @spark o5 l8 q7 e4 g g >c4 c< b a4 a b a4 f+4 d4 f+ f+ b4 a g e4 g b >e2< e4 g g >c4 c< b a4 a b a4 f+4
+8: b4 >d d d4 c< b a4 f+ a >d4 f+4<
+
+# outro
+1: @lead o5 l8 q7 e4 g g >c4 c< b a4 a b a4 f+4 a f+ a >d d4 d4< g4 r2.
+2: @harm o4 l8 q7 g1 [ a1 ]2 r1
+3: @arpM o4 l8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 [ @arpM d8 d8 d8 d8 d8 d8 d8 d8 ]2 @arpM < g4 r2. >
+4: @bass o2 l8 q7 c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 < [ d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 < ]2 g4 r2.
+5: @kick o3 l4 [ c4 c4 c4 c4 ]3 c4 r2.
+6: @snare o6 l4 [ r4 c4 r4 c4 ]2 c8 c8 c8 c8 c16 c16 c16 c16 c16 c16 c16 c16 r1
+7: @hat o8 l8 [ v15 c8 v7 c8 v11 c8 v7 c8 v15 c8 v7 c8 v11 c8 v7 c8 v15 ]3 r1
+8: @crash o7 l1 [ r1 ]3 c1
+
+end
+
+# ---- preview: the hook ----
+song preview loop
+# hook
+1: @lead o5 l8 q7 e4 g g >c4 c< b a4 a b a4 f+4 d4 f+ f+ b4 a g e4 g b >e2< e4 g g >c4 c< b a4 a b a4 f+4
+1: b4 >d d d4 c< b a4 f+ a >d4 f+4<
+2: @harm o5 l8 q7 c4 e e a4 a g f+4 f+ g f+4 d4 <b4 >d d g4 f+ e <b4 >e g b2 c4 e e a4 a g f+4 f+ g f+4 d4
+2: g4 b b b4 a g f+4 d f+ a4 b4
+3: @arpM o4 l8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 @arpM d8 d8 d8 d8 d8 d8 d8 d8 @arpm < b8 b8 b8 b8 b8 b8 b8 b8 >
+3: @arpm e8 e8 e8 e8 e8 e8 e8 e8 @arpM c8 c8 c8 c8 c8 c8 c8 c8 @arpM d8 d8 d8 d8 d8 d8 d8 d8
+3: @arpM < g8 g8 g8 g8 g8 g8 g8 g8 > @arpM d8 d8 d8 d8 d8 d8 d8 d8
+4: @bass o2 l8 q7 c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+4: b8 > b8 < b8 > b8 < b8 > b8 < b8 > b8 < e8 > e8 < e8 > e8 < e8 > e8 < e8 > e8 <
+4: c8 > c8 < c8 > c8 < c8 > c8 < c8 > c8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+4: g8 > g8 < g8 > g8 < g8 > g8 < g8 > g8 < d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 <
+5: @kick o3 l4 [ c4 c4 c4 c4 ]8
+6: @snare o6 l4 [ r4 c4 r4 c4 ]8
+7: @hat o8 l8 [ v15 c8 v7 c8 v11 c8 v7 c8 v15 c8 v7 c8 v11 c8 v7 c8 v15 ]8
+8: @spark o5 l8 q7 e4 g g >c4 c< b a4 a b a4 f+4 d4 f+ f+ b4 a g e4 g b >e2< e4 g g >c4 c< b a4 a b a4 f+4
+8: b4 >d d d4 c< b a4 f+ a >d4 e4<
+
+end

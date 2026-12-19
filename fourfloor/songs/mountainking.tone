@@ -1,0 +1,107 @@
+# title: Mountain King
+# artist: Grieg
+# key: b minor
+# genre: stomp
+tempo 144
+
+# ---- instruments ----
+instrument whisper wave=triangle vol=0.45 adsr=2,8,0.7,8
+instrument horn    wave=pulse25  vol=0.45 adsr=0,6,0.7,6 vibrato=0.12,6,10
+instrument scream  wave=saw      vol=0.34 adsr=0,6,0.7,6 detune=0.08
+instrument grit    wave=pulse12  vol=0.22 adsr=0,8,0.5,6
+instrument choir   wave=square   vol=0.18 adsr=6,8,0.8,10 vibrato=0.1,5,6
+instrument arpm    wave=square   vol=0.15 adsr=0,10,0.5,4 arp=0,3,7 arpspeed=2
+instrument arpM    wave=square   vol=0.15 adsr=0,10,0.5,4 arp=0,4,7 arpspeed=2
+instrument bass    wave=nestri   vol=0.58 adsr=0,4,0.8,3
+instrument kick    wave=sine     vol=0.72 adsr=0,6,0,0 slide=-1.6 pitch=c3
+instrument snare   wave=noise    vol=0.38 adsr=0,8,0,0 pitch=c6
+instrument hat     wave=noise    vol=0.12 adsr=0,2,0,0 pitch=c8
+instrument crash   wave=noise    vol=0.22 adsr=0,50,0,0 pitch=c7
+instrument riser   wave=noise    vol=0.18 adsr=70,0,1,0 pitch=c5 slide=0.05
+
+song main
+# intro: beat from bar 1
+1: r1 | r1
+2: r1 | r1
+3: @arpm v6 o4 < b1 | o3 b1
+4: @bass q7 v12 o4 o1 b8 r8 > b8 < b8 r8 b8 > b8 r8 | o2 < b8 r8 > b8 < b8 r8 b8 > b8 r8
+5: @kick v10 [o4 c4 c4 c4 c4]2
+6: r1 | r1
+7: @hat v5 [o4 r8 c8 r8 c8 r8 c8 r8 c8]2
+8: r1 | r1
+# A  theme low and quiet
+1: @whisper q7 v9 o4 b8 > c+8 d8 e8 f+8 d8 f+4 | o5 f8 c+8 f4 e8 c8 e4 | o5 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o5 a8 f+8 d8 f+8 a2 | o5 < b8 > c+8 d8 e8 f+8 d8 f+4 | o5 f8 c+8 f4 e8 c8 e4 | o5 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o5 a8 f+8 d8 f+8 a2
+2: r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1
+3: v6 @arpm o4 < b1 | [o3 @arpm b1]2 | o3 @arpM d1 | [o3 @arpm b1]3 | o3 @arpM d1
+4: @bass q7 v13 o4 o1 b8 r8 > b8 < b8 r8 b8 > b8 r8 | [o2 < b8 r8 > b8 < b8 r8 b8 > b8 r8]2 | o2 d8 r8 > d8 < d8 r8 d8 > d8 r8 | o3 o1 b8 r8 > b8 < b8 r8 b8 > b8 r8 | [o2 < b8 r8 > b8 < b8 r8 b8 > b8 r8]2 | o2 d8 r8 > d8 < d8 r8 d8 > d8 r8
+5: @kick v11 [o4 c4 c4 c4 c4]8
+6: @snare [o4 r1]8
+7: @hat v6 [o4 r8 c8 r8 c8 r8 c8 r8 c8]8
+8: @crash o4 c1 | [o4 r1]7
+# B  up an octave, snare joins
+1: @horn q7 o4 > b8 > c+8 d8 e8 f+8 d8 f+4 | o6 f8 c+8 f4 e8 c8 e4 | o6 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o6 a8 f+8 d8 f+8 a2 | o6 < b8 > c+8 d8 e8 f+8 d8 f+4 | o6 f8 c+8 f4 e8 c8 e4 | o6 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o6 a8 f+8 d8 f+8 a2
+2: @choir v9 o4 b8 > c+8 d8 e8 f+8 d8 f+4 | o5 f8 c+8 f4 e8 c8 e4 | o5 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o5 a8 f+8 d8 f+8 a2 | o5 < b8 > c+8 d8 e8 f+8 d8 f+4 | o5 f8 c+8 f4 e8 c8 e4 | o5 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o5 a8 f+8 d8 f+8 a2
+3: @arpm o4 < b1 | [o3 @arpm b1]2 | o3 @arpM d1 | [o3 @arpm b1]3 | o3 @arpM d1
+4: @bass q7 o4 o1 b8 > b8 < b8 > b8 < b8 > b8 < b8 > b8 | [o2 < b8 > b8 < b8 > b8 < b8 > b8 < b8 > b8]2 | o2 d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8 | o3 o1 b8 > b8 < b8 > b8 < b8 > b8 < b8 > b8 | [o2 < b8 > b8 < b8 > b8 < b8 > b8 < b8 > b8]2 | o2 d8 > d8 < d8 > d8 < d8 > d8 < d8 > d8
+5: @kick [o4 c4 c4 c4 c4]8
+6: @snare [o4 r4 c4 r4 c4]7 | o4 r4 c8 c8 c8 c8 c4
+7: @hat [o4 r8 c8 r8 c8 r8 c8 r8 c8]8
+8: @crash o4 c1 | [o4 r1]7
+# C  fifth below, 16th hats
+1: @horn q7 o4 > b8 > c+8 d8 e8 f+8 d8 f+4 | o6 f8 c+8 f4 e8 c8 e4 | o6 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o6 a8 f+8 d8 f+8 a2 | o6 < b8 > c+8 d8 e8 f+8 d8 f+4 | o6 f8 c+8 f4 e8 c8 e4 | o6 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o6 a8 f+8 d8 f+8 a2
+2: @grit v10 o4 < b8 > c+8 d8 e8 f+8 d8 f+4 | o4 f8 c+8 f4 e8 c8 e4 | o4 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o4 a8 f+8 d8 f+8 a2 | o4 < b8 > c+8 d8 e8 f+8 d8 f+4 | o4 f8 c+8 f4 e8 c8 e4 | o4 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o4 a8 f+8 d8 f+8 a2
+3: @arpm o4 < b1 | [o3 @arpm b1]2 | o3 @arpM d1 | [o3 @arpm b1]3 | o3 @arpM d1
+4: @bass q7 o4 o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | [o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16]2 | o1 > d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 | o2 < b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | [o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16]2 | o1 > d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16
+5: @kick [o4 c4 c4 c4 c4]8
+6: @snare [o4 r4 c4 r4 c4]7 | o4 v4 c16 v4 c16 v5 c16 v6 c16 v6 c16 v7 c16 v8 c16 v8 c16 v9 c16 v10 c16 v10 c16 v11 c16 v12 c16 v12 c16 v13 c16 v14 c16
+7: @hat v15 o4 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 | [o4 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16]7
+8: @crash o4 c1 | [o4 r1]7
+# breakdown: held notes
+1: @whisper q8 v12 o4 > f+1 | o5 f1 | o5 f+2 > f2 | o6 f+1
+2: @choir v10 o4 > b1 | o5 > c+1 | o6 d1 | o6 c+1
+3: v8 @arpm o4 < b1 | [o3 @arpm b1]3
+4: @bass q8 v11 o4 o1 b1 | [o1 b1]3
+5: [o4 r1]4
+6: [o4 r1]4
+7: @hat v7 [o4 r8 c8 r8 c8 r8 c8 r8 c8]4
+8: @riser [o4 r1]2 | [o4 c1]2
+# build: theme climbs, snare roll
+1: @scream q6 o4 b8 > c+8 d8 e8 f+8 d8 f+4 | o5 d8 e8 f8 g8 a8 f8 a4 | o5 f+8 g+8 a8 b8 > c+8 < a8 > c+4 | o6 < b16 a16 f+16 d16 < b16 > d16 f+16 a16 b16 a16 f+16 d16 b4
+2: r1 | r1 | r1 | r1
+3: @arpm o4 < b1 | o3 @arpm b1 | o3 @arpM g1 | o3 @arpM f+1
+4: @bass q7 o4 o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | o1 g16 g16 > g16 < g16 g16 g16 > g16 < g16 g16 g16 > g16 < g16 g16 g16 > g16 < g16 | o1 f+16 f+16 > f+16 < f+16 f+16 f+16 > f+16 < f+16 f+16 f+16 > f+16 < f+16 f+16 f+16 > f+16 < f+16
+5: @kick [o4 c4 c4 c4 c4]3 | o4 c8 c8 c8 c8 c8 c8 c8 c8
+6: @snare o4 r1 | o4 v3 c8 v3 c8 v4 c8 v5 c8 v6 c8 v7 c8 v8 c8 v9 c8 | o4 v5 c16 v5 c16 v5 c16 v6 c16 v6 c16 v7 c16 v7 c16 v8 c16 v8 c16 v9 c16 v9 c16 v10 c16 v10 c16 v11 c16 v11 c16 v12 c16 | o4 v8 c16 v8 c16 v8 c16 v9 c16 v9 c16 v10 c16 v10 c16 v11 c16 v11 c16 v12 c16 v12 c16 v13 c16 v13 c16 v14 c16 v14 c16 v15 c16
+7: @hat v15 o4 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 | [o4 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16]3
+8: @riser [o4 c1]4
+# climax: everything, theme in two octaves
+1: @scream q7 o4 > b8 > c+8 d8 e8 f+8 d8 f+4 | o6 f8 c+8 f4 e8 c8 e4 | o6 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o6 a8 f+8 d8 f+8 a2 | o6 < b8 > c+8 d8 e8 f+8 d8 f+4 | o6 f8 c+8 f4 e8 c8 e4 | o6 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o6 a8 f+8 d8 f+8 a2
+2: @horn v12 o4 b8 > c+8 d8 e8 f+8 d8 f+4 | o5 f8 c+8 f4 e8 c8 e4 | o5 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o5 a8 f+8 d8 f+8 a2 | o5 < b8 > c+8 d8 e8 f+8 d8 f+4 | o5 f8 c+8 f4 e8 c8 e4 | o5 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o5 a8 f+8 d8 f+8 a2
+3: @arpm o4 < b1 | [o3 @arpm b1]2 | o3 @arpM d1 | [o3 @arpm b1]3 | o3 @arpM d1
+4: @bass q7 o4 o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | [o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16]2 | o1 > d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 | o2 < b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | [o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16]2 | o1 > d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16
+5: @kick [o4 c4 c4 c4 c4]8
+6: @snare [o4 r4 c4 r4 c4]7 | o4 v6 c16 v6 c16 v7 c16 v7 c16 v8 c16 v9 c16 v9 c16 v10 c16 v10 c16 v11 c16 v12 c16 v12 c16 v13 c16 v13 c16 v14 c16 v15 c16
+7: @hat v15 o4 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 | [o4 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16]7
+8: @crash o4 c1 | [o4 r1]7
+# ending: crash
+1: @scream q7 o4 > b4 b4 b4 b4 | o5 > d4 d4 d4 d4 | o6 f+4 f+4 f+4 f+4 | o6 < b4 r4 r2
+2: @horn o4 b4 b4 b4 b4 | o4 > d4 d4 d4 d4 | o5 f+4 f+4 f+4 f+4 | o5 < b4 r4 r2
+3: @arpm o4 < b1 | [o3 @arpm b1]3
+4: @bass q7 o4 o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | [o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16]2 | o1 b4 r4 r2
+5: [o4 c4 c4 c4 c4]3 | o4 c4 r4 r2
+6: @snare [o4 r4 c4 r4 c4]2 | o4 v6 c16 v6 c16 v7 c16 v7 c16 v8 c16 v9 c16 v9 c16 v10 c16 v10 c16 v11 c16 v12 c16 v12 c16 v13 c16 v13 c16 v14 c16 v15 c16 | o4 c4 r4 r2
+7: @hat v15 o4 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 | [o4 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16]2 | o4 c4 r4 r2
+8: @crash [o4 r1]3 | o4 c1
+end
+
+song preview loop
+# hook
+1: @horn q7 o4 > b8 > c+8 d8 e8 f+8 d8 f+4 | o6 f8 c+8 f4 e8 c8 e4 | o6 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o6 a8 f+8 d8 f+8 a2 | o6 < b8 > c+8 d8 e8 f+8 d8 f+4 | o6 f8 c+8 f4 e8 c8 e4 | o6 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o6 a8 f+8 d8 f+8 a2
+2: @grit v10 o4 < b8 > c+8 d8 e8 f+8 d8 f+4 | o4 f8 c+8 f4 e8 c8 e4 | o4 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o4 a8 f+8 d8 f+8 a2 | o4 < b8 > c+8 d8 e8 f+8 d8 f+4 | o4 f8 c+8 f4 e8 c8 e4 | o4 < b8 > c+8 d8 e8 f+8 d8 f+8 b8 | o4 a8 f+8 d8 f+8 a2
+3: @arpm o4 < b1 | [o3 @arpm b1]2 | o3 @arpM d1 | [o3 @arpm b1]3 | o3 @arpM d1
+4: @bass q7 o4 o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | [o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16]2 | o1 > d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 | o2 < b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 | [o1 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16 b16 b16 > b16 < b16]2 | o1 > d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16 d16 d16 > d16 < d16
+5: @kick [o4 c4 c4 c4 c4]8
+6: @snare [o4 r4 c4 r4 c4]7 | o4 v4 c16 v4 c16 v5 c16 v6 c16 v6 c16 v7 c16 v8 c16 v8 c16 v9 c16 v10 c16 v10 c16 v11 c16 v12 c16 v12 c16 v13 c16 v14 c16
+7: @hat v15 o4 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 | [o4 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16 v15 c16 v6 c16 v10 c16 v6 c16]7
+8: @crash o4 c1 | [o4 r1]7
+end

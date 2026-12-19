@@ -85,3 +85,18 @@ Download: [ARCAVITA.v32](ARCAVITA/ARCAVITA.v32)
 ![menu](ARCAVITA/images/menu.png)
 ![gameplay screenshot 1](ARCAVITA/images/wilds.png)
 ![gameplay screenshot 2](ARCAVITA/images/defend.png)
+
+## Four on the Floor
+
+A  four-panel  dance game,  making  use  of  V32SYNTH to  minimize  asset
+footprints for sound.
+
+Written  in Lua  with [v32lua](https://github.com/wedge1020/v32lua),  and
+optimized with the [v32opt](https://github.com/wedge1020/v32opt) assembly
+
+Download: [fourfloor.v32](fourfloor/bin/fourfloor.v32)
+
+![title screen](fourfloor/images/title.png)
+![menu](fourfloor/images/select.png)
+![gameplay screenshot 1](fourfloor/images/cancan.png)
+![gameplay screenshot 2](fourfloor/images/marigold.png)

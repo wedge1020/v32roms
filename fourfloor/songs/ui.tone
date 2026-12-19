@@ -1,0 +1,46 @@
+# ui.tone: menu and game sounds (title music is a song's preview)
+tempo 150
+
+instrument pip   wave=square   vol=0.35 adsr=0,4,0.3,4
+instrument bell  wave=triangle vol=0.60 adsr=0,12,0.4,14
+instrument stab  wave=pulse25  vol=0.40 adsr=0,10,0.5,10
+instrument clap  wave=noise    vol=0.45 adsr=0,5,0,0 pitch=e7
+instrument crash wave=noise    vol=0.40 adsr=0,50,0,0 pitch=a7
+instrument thud  wave=sine     vol=0.80 adsr=0,12,0,0 slide=-1.2
+instrument low   wave=saw      vol=0.40 adsr=0,20,0.3,16 slide=-0.1
+
+sfx move
+1: @pip o6 l32 c
+end
+
+sfx ok
+1: @stab o5 l16 c g >c8
+end
+
+sfx back
+1: @stab o5 l16 g c
+end
+
+sfx tick
+1: @clap l16 c
+end
+
+sfx drop
+1: @thud o3 l16 c
+end
+
+sfx join
+1: @bell o5 l16 e g >c e4
+end
+
+sfx crowd
+1: @crash l1 c
+end
+
+sfx lose
+1: @low o3 l8 c <b- a- g2
+end
+
+sfx win
+1: @bell o5 l16 c e g >c8 <g >c4
+end

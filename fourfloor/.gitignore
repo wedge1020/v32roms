@@ -1,0 +1,4 @@
+obj/*
+bin/*
+songs/*.wav
+__pycache__/
