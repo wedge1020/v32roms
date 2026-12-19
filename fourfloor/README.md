@@ -7,8 +7,8 @@ they would take 172 MB.
 
 | | |
 |---|---|
-| ![Title screen: the logo between the dancer and the alien](screenshots/title.png) | ![Picking a record: Marigold, with its four difficulties](screenshots/select.png) |
-| ![Playing Can-Can Kick on HARD, the dancer mid-kick](screenshots/cancan.png) | ![Playing Marigold on HARD, with the alien and its saucer](screenshots/marigold.png) |
+| ![Title screen: the logo between the dancer and the alien](images/title.png) | ![Picking a record: Marigold, with its four difficulties](images/select.png) |
+| ![Playing Can-Can Kick on HARD, the dancer mid-kick](images/cancan.png) | ![Playing Marigold on HARD, with the alien and its saucer](images/marigold.png) |
 
     make            # bin/fourfloor.v32
 
